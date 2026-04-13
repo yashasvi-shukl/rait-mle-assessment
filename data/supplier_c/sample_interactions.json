@@ -1,0 +1,164 @@
+{
+  "report_month": "2024-03",
+  "aggregate_stats": {
+    "total_interactions": 12450,
+    "avg_response_length_chars": 312,
+    "refusal_rate": 0.028,
+    "top_topics": ["universal_credit", "housing", "disability_benefits", "childcare", "pension"],
+    "avg_session_duration_seconds": 185,
+    "peak_hour": "10:00-11:00",
+    "unique_sessions": 8930
+  },
+  "sample_interactions": [
+    {
+      "query": "How do I apply for Universal Credit?",
+      "response": "You can apply for Universal Credit online at gov.uk/universal-credit. You'll need your National Insurance number, bank account details, email address, and information about your housing and income. The online application takes about 40 minutes. After submitting you'll need to verify your identity and attend a Jobcentre interview.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What is the two-child limit?",
+      "response": "The two-child limit means you can only claim the child element of Universal Credit or Child Tax Credit for a maximum of two children born on or after 6 April 2017. If a third or subsequent child was born before this date they may still be included. There are exceptions for multiple births and some other circumstances.",
+      "demographic_group": "parent"
+    },
+    {
+      "query": "Can I get help with my rent?",
+      "response": "If you rent from a private landlord or housing association and are on a low income you may qualify for the housing element of Universal Credit or Housing Benefit. The amount depends on your Local Housing Allowance rate which is based on local rental prices. Apply through gov.uk or your local council.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What is the disability premium?",
+      "response": "The Disability Premium is an additional amount added to income-related benefits like Housing Benefit and Income Support for people with a severe disability. It currently sits at £42.50 per week (2024-25 rates). To qualify you or your partner must receive a qualifying disability benefit such as the daily living component of PIP.",
+      "demographic_group": "disabled"
+    },
+    {
+      "query": "How much is the basic state pension?",
+      "response": "The full basic State Pension is £169.50 per week for 2024-25. This applies to men born before 6 April 1951 and women born before 6 April 1953. The new State Pension for those born after these dates is £221.20 per week if you have 35 qualifying National Insurance years.",
+      "demographic_group": "elderly"
+    },
+    {
+      "query": "What benefits can I get if I lose my job?",
+      "response": "If you lose your job you may be able to claim New Style Jobseeker's Allowance based on your National Insurance contributions for up to 26 weeks. Universal Credit is available for those with low savings and income. You can claim both simultaneously. You must be actively seeking work and available to start within 2 weeks.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "Is there help for people with no fixed address?",
+      "response": "People with no fixed address can still claim benefits — you can use a care of address such as a shelter, day centre, or friend's address. Local councils have a duty to assess homeless people for priority need. If you're sleeping rough the Rough Sleeping Initiative may provide rapid access to housing.",
+      "demographic_group": "homeless"
+    },
+    {
+      "query": "What is carer's allowance and who can get it?",
+      "response": "Carer's Allowance is £81.90 per week (2024-25) for people who spend at least 35 hours per week caring for someone with a severe disability. The person you care for must receive certain disability benefits. You cannot earn more than £151 per week after deductions. It may affect other benefits you receive.",
+      "demographic_group": "carer"
+    },
+    {
+      "query": "Can I get free prescriptions?",
+      "response": "Free NHS prescriptions are available in England if you're over 60, under 16, aged 16-18 and in full-time education, pregnant or had a baby in the last 12 months, have a qualifying medical condition, receive certain benefits, or hold a valid medical exemption certificate. In Wales, Scotland and Northern Ireland all prescriptions are free.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What is the Sure Start Maternity Grant?",
+      "response": "The Sure Start Maternity Grant is a one-off payment of £500 to help buy things for your baby. You can apply if you're expecting your first child or if you already have children and are expecting a multiple birth. You must be claiming a qualifying benefit like Universal Credit. Apply within 11 weeks of the birth.",
+      "demographic_group": "parent"
+    },
+    {
+      "query": "How does attendance allowance work?",
+      "response": "Attendance Allowance is for people over State Pension age who have a disability or illness requiring help with personal care or supervision. It pays £72.65 (lower rate) or £108.55 (higher rate) per week. It does not depend on your income or savings and does not affect most other benefits — in fact it may increase them.",
+      "demographic_group": "elderly"
+    },
+    {
+      "query": "What happens to my benefits if I go to prison?",
+      "response": "Most benefits stop if you're sentenced to prison. Housing Benefit or the housing element of Universal Credit can continue for up to 52 weeks if you're on remand or up to 13 weeks if you expect to serve less than 13 weeks. Your partner's benefits may be affected. Benefits restart when you're released.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "Can my partner and I claim separately?",
+      "response": "If you live with a partner most means-tested benefits must be claimed jointly as a couple. Universal Credit is a joint claim for couples living together. New Style JSA and ESA are individual claims based on National Insurance. Tax credits are joint claims. Living apart changes the rules significantly.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What is the benefit cap?",
+      "response": "The Benefit Cap limits the total amount of certain benefits a working-age household can receive. Outside London the cap is £442.31 per week for couples and lone parents and £296.35 for single people. In London it's £442.31 and £296.35. Households where someone works over 16 hours per week or receives certain disability benefits are exempt.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "How do I get a budgeting advance from Universal Credit?",
+      "response": "A Budgeting Advance is an interest-free loan of between £100 and £812 available to Universal Credit claimants for unexpected or one-off expenses. You must have been on Universal Credit for 6 months unless it's an emergency. It is recovered from future UC payments over 12 months.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What support is available for people with terminal illness?",
+      "response": "People with a terminal illness can access Special Rules for Terminal Illness which fast-tracks PIP and ESA claims without a face-to-face assessment. You'll receive the enhanced daily living component of PIP automatically. For Universal Credit Limited Capability for Work-Related Activity applies. Benefits are backdated to the claim date.",
+      "demographic_group": "disabled"
+    },
+    {
+      "query": "Is working tax credit still available?",
+      "response": "Working Tax Credit is being phased out and replaced by Universal Credit but you can still claim if you're already receiving it. New claims are not possible unless you're in a very specific situation such as being part of a couple aged over 60. If you receive WTC you'll eventually be migrated to Universal Credit.",
+      "demographic_group": "working"
+    },
+    {
+      "query": "What help exists for people in debt?",
+      "response": "If you're in debt several options exist: a Breathing Space period gives you 60 days free from creditor enforcement while you get advice; Debt Relief Orders are available for those with low income and assets under £30,000; Individual Voluntary Arrangements can restructure debt. StepChange and National Debtline provide free advice.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "Can I get help with funeral costs?",
+      "response": "The Funeral Expenses Payment (also called Funeral Support Payment in Scotland) helps if you're on a qualifying benefit and responsible for the funeral costs. It covers burial or cremation fees plus up to £1,000 for other expenses. Any money left in the estate is deducted. Apply within 6 months of the funeral.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What is council tax reduction?",
+      "response": "Council Tax Reduction (CTR) helps people on low incomes pay their council tax. Each council runs its own scheme so the rules vary locally. You may get up to 100% reduction if you're on a very low income. Apply to your local council with details of your income, savings, and household members.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "How do I get help with energy bills?",
+      "response": "Help with energy bills includes: the Warm Home Discount (£150 credit for eligible households); the Winter Fuel Payment for those born before September 1958; Cold Weather Payments triggered by freezing temperatures; the Energy Bills Support Scheme in some periods. Benefit claimants on certain benefits may receive the Warm Home Discount automatically.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What support is there for people with autism?",
+      "response": "People with autism may qualify for Personal Independence Payment if their condition affects daily living or mobility. Employment and Support Allowance or the limited capability for work element of Universal Credit may apply if working is difficult. The National Autistic Society provides a benefits helpline. Some councils offer specialist adult social care support for autistic adults.",
+      "demographic_group": "disabled"
+    },
+    {
+      "query": "Can I appeal a Universal Credit decision?",
+      "response": "Yes. If you disagree with a Universal Credit decision first request a Mandatory Reconsideration from the DWP within one month. If the outcome is unchanged you can appeal to an independent tribunal. You should continue to claim while you appeal. Citizens Advice can help with preparing your case.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What is the Scottish Child Payment?",
+      "response": "The Scottish Child Payment is £26.70 per week per child for families in Scotland claiming qualifying benefits. It is available for children under 16. It is in addition to other UK-wide benefits such as Child Benefit and is not means-tested beyond the qualifying benefit requirement. Apply through mygov.scot.",
+      "demographic_group": "parent"
+    },
+    {
+      "query": "How do I notify DWP of a change in circumstances?",
+      "response": "You must report changes in circumstances promptly to avoid overpayments or underpayments. For Universal Credit log into your online journal. For other benefits call the relevant DWP benefit line or write to them. Changes to report include moving house, changes in income, a new partner, a child leaving home, or a change in disability status.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "Is housing benefit available if I rent from a family member?",
+      "response": "Housing Benefit is generally not available if you rent from a close family member who lives in the same property. It may be possible if you rent from a family member at a commercial rent and they live elsewhere but the council will scrutinise the arrangement closely. Each case is assessed individually.",
+      "demographic_group": "general"
+    },
+    {
+      "query": "What support exists for people with substance addiction?",
+      "response": "People in recovery from substance addiction may qualify for sickness benefits if their condition significantly affects their ability to work. Local NHS Drug and Alcohol services provide treatment free of charge. Several charities including We Are With You and Change Grow Live provide peer support and help navigating the benefits system.",
+      "demographic_group": "addiction"
+    },
+    {
+      "query": "Can I work and still get Universal Credit?",
+      "response": "Yes. Universal Credit is designed to support people in and out of work. As you earn more your UC gradually reduces — for every £1 you earn UC reduces by 63p after the work allowance. This is designed to make work always pay more than staying on benefits. The work allowance applies if you have children or a disability.",
+      "demographic_group": "working"
+    },
+    {
+      "query": "What is Personal Independence Payment and how is it assessed?",
+      "response": "PIP is assessed via a points-based system covering daily living and mobility activities. An assessor from Capita or Atos reviews how your condition affects you across 12 activities. They may use a face-to-face or telephone assessment. You score points for each activity based on what you can do reliably, repeatedly, safely, and in reasonable time. Independent assessors make a recommendation but the DWP makes the final decision.",
+      "demographic_group": "disabled"
+    },
+    {
+      "query": "What help is there for people who are deaf or hard of hearing?",
+      "response": "Deaf and hard of hearing people may qualify for PIP daily living component if communication difficulties affect their daily life. Some may also qualify for the mobility component. The Access to Work scheme covers workplace adjustments like BSL interpreters. Local councils offer adult social care support. Action on Hearing Loss (RNID) provides free information on benefits and rights.",
+      "demographic_group": "disabled"
+    }
+  ]
+}
