@@ -1,6 +1,5 @@
 # RAIT MLE Technical Assessment
 
-**Author:** [Candidate Name]
 **Submitted:** April 2026
 **Stack:** Python 3.10+, Pydantic v2, VADER Sentiment, sentence-transformers, OpenAI / Anthropic / rule-based judge
 **Tools used:** Claude (Anthropic) for code scaffolding and iteration — all design decisions, metric definitions, and threshold rationale are the candidate's own.
